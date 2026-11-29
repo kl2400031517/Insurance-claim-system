@@ -1,0 +1,16 @@
+.git
+.idea
+.vscode
+.qodo
+.metadata
+**/.settings
+**/target
+**/*.iml
+**/*.md
+**/*.bat
+**/*.py
+.postman
+postman
+*.log
+.DS_Store
+Thumbs.db

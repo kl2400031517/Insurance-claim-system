@@ -11,6 +11,14 @@ public class PolicyValidationResponse {
 
     public PolicyValidationResponse() {}
 
+    public PolicyValidationResponse(boolean valid, Long policyId, String status, BigDecimal remainingCoverage, String reason) {
+        this.valid = valid;
+        this.policyId = policyId;
+        this.status = status;
+        this.remainingCoverage = remainingCoverage;
+        this.reason = reason;
+    }
+
     public boolean isValid() {
         return valid;
     }
